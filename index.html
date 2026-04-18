@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<head>
+    <title>editor is loading...</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <canvas id="canvas"></canvas>
+    <div class="select">
+        <button class="selec" id="normal">Normal</button><br><br><br><br>
+        <button class="selec" id="tree">Tree</button><br><br><br><br>
+        <button class="selec" id="bush">Bush</button><br><br><br><br>
+        <div id="bush_t">
+        <p>Num of leaves <input id="bush_l" type="number" min="1" max="10" value="2"></p>
+        
+        </div>
+        <button class="selec" id="flowers">Flowers</button><br><br><br><br>
+        <div id="flowers_t">
+        <p>Num of flowers <input id="flowers_l" type="number" min="1" max="10" value="4"></p>
+        
+        </div>
+        <button class="selec" id="text">Text</button><br><br><br><br>
+        <div id="text_t">
+        <p>Size <input id="text_l" type="number" min="10" max="100" value=30></p>
+        <p>Text <input id="text_l2"></p>
+        <p>Bold <input id="bold" type="checkbox" checked></p>
+        <button id="delete_txt">Delete text</button>
+        </div>
+    </div>
+    <div class="select2">
+        <button class="selec" id="key">Key</button><br><br><br><br>
+        <div id="key_t">
+        <p>Key <input id="key_l" type="text" maxlength="1" value="F"></p>
+        </div>
+        <button class="selec" id="trigger">Trigger [TODO]</button><br><br><br><br>
+        <button class="selec" id="delete">Delete</button><br><br><br><br>
+        <button class="selec" id="drag">Drag</button><br><br><br><br>
+        <p>Ghost?<input id="ghost" type="checkbox" checked></p>
+        <p>Color<input id="color" type="color"></p>
+        <button id = "undo" onclick="undo();">Undo</button>
+        <button id = "import" >Import</button>
+    </div>
+
+    <script src="utils.js"></script>
+    <script src="renderer.js"></script>
+    <script src="level_sys.js"></script>
+    <script src="keys.js"></script>
+    <script src="editor.js"></script>
+    <script src="script.js"></script>
+    <script src="loader.js"></script>
+    <script src="level.js"></script>
+</body>
